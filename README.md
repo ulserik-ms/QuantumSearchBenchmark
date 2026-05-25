@@ -1,6 +1,6 @@
 # QuantumSearchBenchmark
 
-Grover's search algorithm implemented in **Qiskit 1.x**, applied to finding perfect numbers. Benchmarked against classical linear search to demonstrate and measure the provable **O(√N) quantum speedup**.
+Grover's search algorithm implemented in **Qiskit 2.x**, applied to finding perfect numbers. Benchmarked against classical linear search to demonstrate and measure the provable **O(√N) quantum speedup**.
 
 Simulated on IBM's `AerSimulator` — success probability matched theory at **96.0%**.
 
