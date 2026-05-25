@@ -169,9 +169,13 @@ Two plots are generated:
 
 **`probability_distribution.png`** — Bar chart of all 16 measurement probabilities. After 3 iterations, `|6⟩` concentrates ~96% of total probability, while the remaining 15 states share the remaining ~4%.
 
+![Probability Distribution](probability_distribution.png)
+
 **`oracle_comparison.png`** — Two-panel figure:
 - Left: log-log plot of oracle calls vs N for n = 1 to 20 qubits. Theory curves (O(N) and O(√N)) are overlaid with computed data points for n = 2 to 10. This project's N = 16 is highlighted.
 - Right: Speedup factor (classical average / Grover queries) as a function of N, showing the growing quantum advantage.
+
+![Oracle Comparison](oracle_comparison.png)
 
 ---
 
