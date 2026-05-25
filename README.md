@@ -4,6 +4,8 @@ Grover's search algorithm implemented in **Qiskit 2.x**, applied to finding perf
 
 Simulated on IBM's `AerSimulator` — success probability matched theory at **96.0%**.
 
+**Repository:** https://github.com/ulserik-ms/QuantumSearchBenchmark
+
 ---
 
 ## Background
